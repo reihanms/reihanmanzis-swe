@@ -21,20 +21,23 @@ const experienceData = [
     website: "synergy.com.sg",
     description: (
       <p>
-        I build the company&apos;s core super app in Next.js, using the App
-        Router to keep it fast and search-friendly while it streamlines the
-        team&apos;s day-to-day business operations. <br /> <br />
-        I also built sign-in with OAuth, Passkey, credentials and QR-code
-        login, so accounts stay secure without slowing anyone down. Alongside that, I
-        review code across the team and write the technical documentation.
+        I&apos;m a core engineer on the company&apos;s multi-tenant operations
+        super app in Next.js and the DRI for its tenant application. I also
+        built most of a new admin console for tenant management, from passkey
+        and 2FA sign-in and role-based access to its Docker and GitHub Actions
+        pipeline. <br /> <br />
+        I shipped the codebase&apos;s first passkey and QR-code sign-in, led the
+        authentication part of our Next.js 16 upgrade, and run large refactors
+        with AI agents under my review. Alongside that, I review code across
+        the team.
       </p>
     ),
     skills: [
       "Next.js",
       "TypeScript",
       "Authentication",
+      "TanStack Query",
       "Code Review",
-      "Technical Documentation",
       "Notion Automation",
       "International Collaboration",
     ],

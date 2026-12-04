@@ -67,8 +67,8 @@ export default function AboutMe() {
               Today I&apos;m a Software Engineer II at{" "}
               <strong className="text-white">Synergy Financial Advisers</strong>
               , a Singapore company, working remotely on its Singapore team. I
-              build its core super app in Next.js, with a focus on performance
-              and secure sign-in (Passkey, OAuth). On the side, I freelance on
+              work on its core super app in Next.js, built its new admin console,
+              and focus on secure sign-in (Passkey, 2FA, OAuth). On the side, I freelance on
               Upwork as a Top Rated engineer, where I lead the build of{" "}
               <strong className="text-white">GoTypical</strong> for a client.
             </p>

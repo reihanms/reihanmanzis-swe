@@ -41,7 +41,7 @@ const expertise: Expertise[] = [
     icon: <ShieldCheck size={22} />,
     title: "Auth & security",
     description:
-      "Sign-in that is secure without getting in the way: OAuth, Passkey, credentials and QR-code login.",
+      "Sign-in that is secure without getting in the way: OAuth, Passkey, QR-code login and 2FA, plus security headers and CSRF checks.",
     proof: "Synergy · thesis on Next.js security against the OWASP Top 10",
     tools: ["OAuth", "Passkey", "OWASP"],
   },
@@ -74,7 +74,7 @@ const expertise: Expertise[] = [
     title: "Cloud & DevOps",
     description:
       "Versioned releases, backups with a tested restore path, bot protection and error monitoring.",
-    proof: "GoTypical on Vercel · CI/CD and containers at Synergy",
+    proof: "GoTypical on Vercel · Docker and GitHub Actions pipeline for Synergy's admin console",
     tools: ["Vercel", "Docker", "CI/CD", "Sentry"],
   },
   {
