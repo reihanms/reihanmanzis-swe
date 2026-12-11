@@ -9,10 +9,10 @@ import Portrait from "@/assets/images/reihan.jpg";
 import { site } from "@/lib/site";
 
 const stats = [
-  { value: "Top Rated", label: "on Upwork, with 100% Job Success" },
+  { value: "SE II", label: "at a Singapore fintech" },
+  { value: "Top Rated", label: "on Upwork, 100% Job Success" },
   { value: "1,000+", label: "freelance hours delivered" },
-  { value: "SE II", label: "at a Singapore financial advisory firm" },
-  { value: "3 years", label: "shipping production web apps" },
+  { value: "3+ years", label: "shipping production web apps" },
 ];
 
 const stack = [
@@ -21,14 +21,19 @@ const stack = [
   "TypeScript",
   "NestJS",
   "Node.js",
+  "TanStack Query",
+  "Statsig",
+  "Better Auth",
   "PostgreSQL",
   "Prisma",
+  "Redis",
   "Tailwind CSS",
   "Framer Motion",
   "Supabase",
   "Stripe",
   "Algolia",
   "Docker",
+  "GitHub Actions",
   "Vercel",
 ];
 
@@ -68,7 +73,7 @@ export default function HeroSection() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-primary-200 opacity-60" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-primary-200" />
               </span>
-              Open to new opportunities
+              Open to new opportunities · relocation ready
             </span>
           </span>
         </motion.div>
@@ -87,10 +92,10 @@ export default function HeroSection() {
           {...rise(0.2)}
           className="max-w-2xl text-lg leading-relaxed text-white/65 md:text-xl"
         >
-          I&apos;m a Software Engineer II at a Singapore company and a Top Rated
-          freelancer on Upwork. I work across TypeScript, Next.js and NestJS,
-          and I build AI-native: agents move fast, while each project&apos;s
-          context, reviews and tests keep the quality bar high.
+          I&apos;m a Software Engineer II at a Singapore fintech and a Top Rated
+          freelancer on Upwork. I work across TypeScript, Next.js, and NestJS,
+          building with AI agents backed by per-project knowledge bases, strict
+          code reviews, and automated tests.
         </motion.p>
 
         <motion.div {...rise(0.3)} className="flex flex-wrap gap-3">

@@ -32,7 +32,7 @@ const Navbar = () => {
         )}
       >
         <Link href="/" aria-label="Back to home" onClick={() => setOpen(false)}>
-          <Image src={Logo} alt="Reihan Ms. logo" width={96} height={96} />
+          <Image src={Logo} alt="Reihan Manzis logo" width={96} height={96} />
         </Link>
 
         <div className="hidden items-center gap-1 md:flex">

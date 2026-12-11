@@ -28,7 +28,7 @@ export async function generateMetadata({
   const project = getProject(slug);
   if (!project) return {};
   return {
-    title: `${project.title} | Reihan Ms.`,
+    title: `${project.title} | Reihan Manzis`,
     description: `${project.tagline}. ${project.role}.`,
   };
 }

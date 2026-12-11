@@ -16,47 +16,52 @@ const experienceData = [
   {
     role: "Software Engineer II",
     company: "Synergy Financial Advisers Ltd",
-    date: "2024 - Present",
+    date: "Jul 2024 – Present",
     location: "Singapore · Remote",
     website: "synergy.com.sg",
     description: (
       <p>
-        I&apos;m a core engineer on the company&apos;s multi-tenant operations
-        super app in Next.js and the DRI for its tenant application. I also
-        built most of a new admin console for tenant management, from passkey
-        and 2FA sign-in and role-based access to its Docker and GitHub Actions
-        pipeline. <br /> <br />
-        I shipped the codebase&apos;s first passkey and QR-code sign-in, led the
-        authentication part of our Next.js 16 upgrade, and run large refactors
-        with AI agents under my review. Alongside that, I review code across
-        the team.
+        Core engineer on a 9,000-file multi-tenant Next.js super app (47 of 52
+        modules) and DRI for the tenant application, shipping 200 fixes across
+        both apps in the last 12 months. Built 86% of a new Next.js admin
+        console with passkey and 2FA sign-in, RBAC, audit logs, and a Docker
+        and GitHub Actions pipeline deploying in under 2 minutes. <br /> <br />
+        Set up Statsig across both apps (200+ feature gates for A/B experiments
+        and staged rollouts), authored 75 shared components imported by 996
+        files, and led AI-assisted refactors under my review including Tailwind
+        CSS 3 to 4 across 1,123 files and a 7,553-line MVVM and React Query
+        rebuild from zero to 121 unit tests. Led our 170-file NextAuth to
+        Better Auth migration, reviewed 3,050+ teammate pull requests, and
+        onboarded two frontend engineers.
       </p>
     ),
     skills: [
       "Next.js",
       "TypeScript",
-      "Authentication",
       "TanStack Query",
-      "Code Review",
-      "Notion Automation",
-      "International Collaboration",
+      "Statsig",
+      "Better Auth",
+      "Docker",
+      "GitHub Actions",
+      "Design Systems",
+      "Unit Testing",
     ],
     logo: SynergyLogo,
   },
   {
     role: "Freelance Full-Stack Engineer",
     company: "Upwork",
-    date: "2025 - Present",
+    date: "Aug 2025 – Present",
     location: "Remote",
     description: (
       <p>
-        Top Rated freelancer with a 100% Job Success score, building Next.js
-        products for clients abroad. <br /> <br />
-        My main engagement is GoTypical, a social decision layer for software
-        workflows. The idea and the product are my client&apos;s; I&apos;m the
-        lead engineer turning it into a working product, covering product
-        engineering, UI design, cloud and DevOps, from the first screen to
-        production.
+        Top Rated engineer with 100% Job Success and 1,000+ hours delivered for
+        international clients. <br /> <br />
+        Lead engineer on GoTypical, turning the founder&apos;s concept into a
+        live Next.js 16 and Prisma platform with 420+ programmatic SEO pages,
+        Stripe subscriptions built for exactly-once webhooks, Algolia search,
+        and a Vercel release pipeline. Raised technical SEO health from 94 to
+        100 and cut crawl errors from 166 to 2 in ten weeks.
       </p>
     ),
     skills: [
@@ -73,44 +78,43 @@ const experienceData = [
   {
     role: "Full Stack Engineer",
     company: "FolkaTech",
-    date: "2023 - 2024",
+    date: "Oct 2023 – Jul 2024",
     location: "Bandung, Indonesia",
     website: "folkatech.com",
     description: (
       <p>
-        Built and shipped full-stack projects for the agency&apos;s clients:
-        Next.js, React and Vue on the front end, NestJS and Laravel on the back
-        end, with PostgreSQL and MySQL underneath. <br /> <br />
-        I wrote reusable, documented code to cut down on bugs, tuned
-        performance across the stack so apps loaded and responded faster, and
-        fit each client&apos;s requirements into tight deadlines.
+        Delivered full-stack web apps and landing pages for agency clients using
+        Next.js, React, and Vue on the front end and NestJS and Laravel APIs on
+        PostgreSQL and MySQL. <br /> <br />
+        Translated client briefs into shipped features under tight Agile sprint
+        deadlines and led production debugging to keep client apps running
+        smoothly.
       </p>
     ),
     skills: [
+      "Next.js",
+      "React",
+      "Vue",
       "NestJS",
+      "Laravel",
       "TypeScript",
       "PostgreSQL",
-      "Docker",
-      "CI/CD",
-      "Laravel",
-      "Next.js",
-      "Software Architecture",
+      "MySQL",
     ],
     logo: FolkaTechLogo,
   },
   {
     role: "Front-End Developer Intern",
     company: "Telkom Indonesia",
-    date: "2023",
+    date: "Feb – Jun 2023",
     location: "Bandung, Indonesia",
     website: "digitalamoeba.id",
     description: (
       <p>
         Front-end intern at Digital Amoeba, Telkom Indonesia&apos;s corporate
         innovation lab, working in an Agile Scrum team. <br /> <br />
-        I built the lab&apos;s new landing page with Next.js and Framer Motion,
-        a playful, animation-heavy page that landed well with its users, and
-        worked on the front end of Ideabox, a multitenant idea platform for
+        Built the lab&apos;s new landing page in Next.js and Framer Motion, and
+        developed the front end of Ideabox, a multitenant idea platform for
         TelkomGroup.
       </p>
     ),
@@ -127,21 +131,20 @@ const experienceData = [
   {
     role: "Software Developer Intern",
     company: "Telkomsel",
-    date: "2022",
+    date: "Aug – Dec 2022",
     location: "Jakarta, Indonesia",
     website: "telkomsel.com",
     description: (
       <p>
         Software development intern in Telkomsel&apos;s IT Directorate.{" "}
         <br /> <br />
-        I built I-Recruitment, a job portal for Telkomsel&apos;s recruitment,
-        with Next.js, NestJS and MySQL, plus a coaching and counseling web app
-        with Yii2 and PostgreSQL. Along the way I finished 10+ courses on
-        Next.js, NestJS, React, APIs, software architecture and testing.
+        Built I-Recruitment, Telkomsel&apos;s recruitment portal, with Next.js,
+        NestJS, and MySQL, alongside a coaching and counseling web app built
+        with Yii2 and PostgreSQL.
       </p>
     ),
 
-    skills: ["Next.js", "NestJS", "React", "Yii2", "MySQL", "Software Testing"],
+    skills: ["Next.js", "NestJS", "React", "Yii2", "MySQL", "PostgreSQL"],
     logo: TelkomselLogo,
   },
 ];
@@ -155,7 +158,7 @@ export default function ProfessionalExperiences() {
       <SectionHeading
         eyebrow="Experience"
         title="Where I've worked"
-        description="Three years of production work, plus the internships that got me started."
+        description="3+ years of production software engineering across Singapore fintech, global freelance builds, and Indonesian tech."
       />
 
       <ol className="relative flex flex-col">

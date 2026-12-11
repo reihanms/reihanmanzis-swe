@@ -158,9 +158,9 @@ export default function HallOfMyWork() {
       className="container mx-auto flex flex-col gap-10 py-24 md:gap-14"
     >
       <SectionHeading
-        eyebrow="Selected work"
-        title="Hall of my work"
-        description="Things I've built for clients, companies and myself. Open any project for the full story: what it is, what I did, and how it turned out."
+        eyebrow="Work"
+        title="Selected work"
+        description="Products I've shipped for clients, companies, and myself. Open any project for the architecture, what I built, and the results."
       />
 
       <FeaturedProject project={featured} />

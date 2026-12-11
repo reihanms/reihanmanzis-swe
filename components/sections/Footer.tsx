@@ -20,12 +20,28 @@ export default function Footer() {
             </Link>
           ))}
           <a
-            href={site.links.instagram}
+            href={site.links.linkedin}
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-white"
           >
-            Instagram
+            LinkedIn
+          </a>
+          <a
+            href={site.links.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-white"
+          >
+            GitHub
+          </a>
+          <a
+            href={site.links.upwork}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition-colors hover:text-white"
+          >
+            Upwork
           </a>
         </nav>
       </div>

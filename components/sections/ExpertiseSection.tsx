@@ -31,9 +31,15 @@ const expertise: Expertise[] = [
     icon: <Bot size={22} />,
     title: "AI-native development",
     description:
-      "I build with AI agents every day, set up so that speed never costs quality. Each project gets its own knowledge base of architecture, patterns, rules and decisions, so the AI starts every task with full context, and every change still passes review, tests and a build before it ships.",
-    proof: "GoTypical, built end to end this way · AI-assisted delivery at Synergy",
-    tools: ["AI agents", "Claude Code", "Project knowledge bases", "Review gates"],
+      "I build with AI agents every day while keeping engineering judgment in the loop. Every project has a living knowledge base of architecture, patterns, rules, and past decisions, and every change passes code review, tests, and build checks before it ships.",
+    proof:
+      "GoTypical shipped end to end · 1,123-file Tailwind upgrade and MVVM refactors at Synergy",
+    tools: [
+      "AI agents",
+      "Claude Code",
+      "Project knowledge bases",
+      "Review gates",
+    ],
     steps: ["Project context", "Build with agents", "Review & test", "Ship"],
     className: "md:col-span-2 border-primary-200/30 bg-primary-500/40",
   },
@@ -41,49 +47,57 @@ const expertise: Expertise[] = [
     icon: <ShieldCheck size={22} />,
     title: "Auth & security",
     description:
-      "Sign-in that is secure without getting in the way: OAuth, Passkey, QR-code login and 2FA, plus security headers and CSRF checks.",
-    proof: "Synergy · thesis on Next.js security against the OWASP Top 10",
-    tools: ["OAuth", "Passkey", "OWASP"],
+      "Passwordless and multi-factor sign-in that holds up under external security audits. Built passkey (WebAuthn), QR-code login, and 2FA, led a 170-file migration to Better Auth, and hardened apps with token revocation, HSTS, CSP, and CSRF checks.",
+    proof: "Synergy · CS thesis on Next.js security against the OWASP Top 10",
+    tools: ["Better Auth", "Passkey", "OAuth", "2FA", "OWASP"],
   },
   {
     icon: <LayoutTemplate size={22} />,
-    title: "Front-end engineering",
+    title: "Front-end architecture & experimentation",
     description:
-      "Fast, accessible interfaces with the Next.js App Router, server rendering and careful caching, plus motion where it actually helps.",
-    proof: "GoTypical's marketing site and app · Synergy's super app",
-    tools: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+      "Large-scale React and Next.js interfaces built for rapid iteration. Authored 75 shared components imported across 996 files, rolled out design tokens over 1,051 files, and set up 200+ Statsig feature gates for staged rollouts and A/B tests.",
+    proof: "Synergy's 9,000-file super app · GoTypical",
+    tools: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "TanStack Query",
+      "Statsig",
+      "Tailwind CSS",
+    ],
   },
   {
     icon: <Layers size={22} />,
     title: "Back end & data",
     description:
-      "APIs, server actions and data models that stay clean as the product grows.",
-    proof: "GoTypical · Folkatech client projects · Telkomsel I-Recruitment",
-    tools: ["NestJS", "Node.js", "Prisma", "PostgreSQL", "MySQL"],
+      "APIs, server actions, and relational data models built to hold up under multi-tenant workflows and production traffic.",
+    proof: "GoTypical · Folkatech client builds · Telkomsel I-Recruitment",
+    tools: ["NestJS", "Node.js", "Prisma", "PostgreSQL", "MySQL", "Redis"],
   },
   {
     icon: <CreditCard size={22} />,
     title: "Payments, search & realtime",
     description:
-      "The product plumbing: subscriptions with webhooks that run exactly once, instant search, and live messaging.",
-    proof: "GoTypical Premium, ⌘K search and direct messages",
+      "Stripe subscriptions engineered for out-of-order and duplicate webhooks with daily reconciliation, instant Algolia search, and realtime messaging.",
+    proof: "GoTypical Premium, ⌘K search, and direct messages",
     tools: ["Stripe", "Algolia", "Pusher", "Supabase"],
   },
   {
     icon: <Cloud size={22} />,
-    title: "Cloud & DevOps",
+    title: "Cloud, CI/CD & testing",
     description:
-      "Versioned releases, backups with a tested restore path, bot protection and error monitoring.",
-    proof: "GoTypical on Vercel · Docker and GitHub Actions pipeline for Synergy's admin console",
-    tools: ["Vercel", "Docker", "CI/CD", "Sentry"],
+      "Versioned release pipelines, containerised deploys under 2 minutes, daily backups with tested restore drills, unit testing, and error monitoring.",
+    proof:
+      "GoTypical on Vercel · Synergy admin console Docker + GitHub Actions",
+    tools: ["Vercel", "Docker", "GitHub Actions", "Unit testing", "Sentry"],
   },
   {
     icon: <PenTool size={22} />,
     title: "Product & UI design",
     description:
-      "From a client's idea to a design system and a shipped product: layouts, components and the details that make an interface feel considered.",
-    proof: "GoTypical's design system, marketing site and app",
-    tools: ["Design systems", "UI design", "Product thinking"],
+      "Taking a rough concept from first layout to a cohesive design system and live product, balancing visual polish with maintainable components and Storybook documentation.",
+    proof: "GoTypical's design system and app · Synergy dark mode & Storybook",
+    tools: ["Design systems", "Storybook", "UI design", "Product thinking"],
     className: "md:col-span-2",
   },
 ];

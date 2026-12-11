@@ -78,11 +78,11 @@ export const projects: Project[] = [
     kind: "Client",
     context: "Freelance client via Upwork",
     period: "2026 – Present",
-    role: "Lead engineer: product, design, cloud & DevOps",
+    role: "Lead engineer across product, design, cloud & DevOps",
     summary:
-      "GoTypical helps people find out which of their AI tools are actually worth what they pay. Members share verdicts on tools (Worth It, Situational, Not Worth It), audit their whole stack in five minutes, compare tools side by side, and ask an AI agent before they commit to a subscription.",
+      "GoTypical helps people find out which AI tools are worth paying for. Members share verdicts on tools (Worth It, Situational, Not Worth It), audit their stack in five minutes, compare tools side by side, and ask an AI agent before committing to a subscription.",
     credit:
-      "GoTypical is my client's idea and product. The vision and the concept are theirs; my job is turning that vision into a real, working product, from the first screen to production.",
+      "GoTypical is my client's product and idea. My role is turning that concept into a live product, from the first screen to production.",
     liveUrl: "https://www.gotypical.com",
     url: "gotypical.com",
     stack: [
@@ -106,14 +106,14 @@ export const projects: Project[] = [
       { value: "v1.7", label: "Versioned production releases" },
     ],
     contributions: [
-      "Built the product end to end in Next.js 16: the marketing site, the logged-in app, the admin area, and more than 420 programmatic SEO pages for tools, comparisons, alternatives and use cases.",
-      "Designed the interface: a dark, instrument-panel design system shared by the marketing pages and the denser app.",
-      "Shipped Premium on Stripe, with webhook handling that processes every payment event exactly once and a daily job that catches anything Stripe missed.",
-      "Built ⌘K search on Algolia across tools, stacks, people and guides, plus a daily reconcile job that keeps the index in sync with the database and keeps private profiles out of search.",
+      "Built the product end to end in Next.js 16 and Prisma across the marketing site, logged-in app, admin console, and 420+ programmatic SEO pages for tools, comparisons, alternatives, and use cases.",
+      "Designed a dark, instrument-panel UI system shared across the marketing pages and the denser app.",
+      "Shipped Premium billing on Stripe with exactly-once webhook handling for out-of-order and duplicate events, three double-billing guards, and a daily reconciliation job.",
+      "Built ⌘K search on Algolia across tools, stacks, people, and guides, plus a daily reconcile job that keeps the index synced with Postgres and keeps private profiles out of search.",
       "Added realtime direct messages with Pusher and transactional email with Resend.",
-      "Run the cloud and DevOps side on Vercel: a two-step release pipeline with versioned tags, daily backups with a rehearsed disaster-recovery runbook, bot protection and rate limits, and error monitoring with Sentry.",
-      "Took the site from a 94 to a 100 technical SEO health score and cut crawl errors from 166 to 2 in about ten weeks, tracked through weekly Ahrefs audits.",
-      "Built the project's AI-native delivery system: a living knowledge base of its architecture, patterns, rules and decisions, plus review, test and build gates, so AI agents ship features end to end without lowering quality.",
+      "Run cloud and DevOps on Vercel with a two-step versioned release pipeline, daily backups with a verified disaster-recovery runbook, bot protection, rate limits, and Sentry monitoring.",
+      "Raised technical SEO health from 94 to 100 and cut crawl errors from 166 to 2 in ten weeks through weekly Ahrefs audits.",
+      "Built an AI-native delivery system backed by a living project knowledge base (architecture, patterns, rules, and decisions) plus automated review, test, and build gates.",
     ],
     devices: {
       desktop: GtDesktopHome,
@@ -188,7 +188,7 @@ export const projects: Project[] = [
     title: "Ideabox",
     tagline: "Multitenant innovation platform for TelkomGroup",
     kind: "Professional",
-    context: "Telkom Indonesia · Digital Amoeba",
+    context: "Telkom Indonesia · Digital Amoeba (Internship)",
     period: "2023",
     role: "Front-end developer",
     summary:
@@ -212,7 +212,7 @@ export const projects: Project[] = [
     title: "Amoeba Landing Page",
     tagline: "A playful landing page for Telkom's innovation lab",
     kind: "Professional",
-    context: "Telkom Indonesia · Digital Amoeba",
+    context: "Telkom Indonesia · Digital Amoeba (Internship)",
     period: "2023",
     role: "Front-end developer",
     summary:
@@ -236,7 +236,7 @@ export const projects: Project[] = [
     title: "Telkomsel I-Recruitment",
     tagline: "Telkomsel's recruitment portal",
     kind: "Professional",
-    context: "Telkomsel · IT Directorate",
+    context: "Telkomsel · IT Directorate (Internship)",
     period: "2022",
     role: "Software developer",
     summary:

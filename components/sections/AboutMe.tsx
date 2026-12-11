@@ -10,13 +10,16 @@ const facts = [
   {
     label: "Education",
     value:
-      "B.CompSc, Universitas Pendidikan Indonesia. GPA 3.90/4.00, cum laude",
+      "B.CompSc, Universitas Pendidikan Indonesia · GPA 3.90/4.00, cum laude",
   },
   { label: "Languages", value: "English (fluent), Indonesian (native)" },
-  { label: "Time zone", value: "UTC+7, used to working with Singapore" },
+  {
+    label: "Location",
+    value: "Bandung, Indonesia (UTC+7) · remote worldwide or open to relocation",
+  },
   {
     label: "Open to",
-    value: "New opportunities: full-time, contract or freelance",
+    value: "Full-time roles (remote or relocation), contract, and freelance",
   },
 ];
 
@@ -58,40 +61,34 @@ export default function AboutMe() {
             className="flex flex-col gap-5 text-lg leading-relaxed text-white/70"
           >
             <p>
-              I&apos;ve built products for companies and businesses, from
-              marketing websites and internal tools to complex enterprise apps,
-              always with a focus on fast, elegant and accessible user
-              experiences.
-            </p>
-            <p>
-              Today I&apos;m a Software Engineer II at{" "}
+              I&apos;m a Software Engineer II at{" "}
               <strong className="text-white">Synergy Financial Advisers</strong>
-              , a Singapore company, working remotely on its Singapore team. I
-              work on its core super app in Next.js, built its new admin console,
-              and focus on secure sign-in (Passkey, 2FA, OAuth). On the side, I freelance on
-              Upwork as a Top Rated engineer, where I lead the build of{" "}
-              <strong className="text-white">GoTypical</strong> for a client.
+              , a Singapore fintech, working remotely on a 9,000-file Next.js
+              super app. I own our tenant application, built 86% of a new admin
+              console, set up 200+ Statsig feature gates, and led our 170-file
+              migration to Better Auth alongside 3,050+ code reviews.
             </p>
             <p>
-              That builds on my full-stack foundation from{" "}
-              <strong className="text-white">FolkaTech</strong>, where I built
-              end-to-end solutions with Nest.js, PostgreSQL and Docker, and my
-              front-end work at{" "}
-              <strong className="text-white">Telkom Indonesia</strong>, where I
-              crafted highly interactive interfaces with Framer Motion in an
-              Agile team.
+              Outside my day job, I&apos;m a Top Rated engineer on Upwork
+              (100% Job Success, 1,000+ hours) and lead engineer on{" "}
+              <strong className="text-white">GoTypical</strong>, taking the
+              founder&apos;s concept from first screen to a live product with
+              Stripe billing, Algolia search, and 420+ pages. Earlier, I built
+              client apps in Next.js and NestJS at{" "}
+              <strong className="text-white">FolkaTech</strong> and shipped
+              front-end projects during internships at{" "}
+              <strong className="text-white">Telkom Indonesia</strong> and{" "}
+              <strong className="text-white">Telkomsel</strong>.
             </p>
             <p>
-              These days I build with AI agents every day. Every project I run
-              has its own knowledge base of architecture, patterns, rules and
-              past decisions, so the AI starts each task with full context, and
-              every change still goes through review and testing before it
-              ships. I get to move several projects forward at once without
-              lowering the bar.
+              I build with AI agents every day while keeping engineering
+              judgment in the loop. Every project has a living knowledge base of
+              its architecture, patterns, rules, and past decisions, and every
+              change goes through review and tests before it ships.
             </p>
             <p>
-              Next, I want to work with a great team on products that solve
-              hard problems and still feel great to use.
+              Next, I want to join a high-bar product engineering team working on
+              ambitious software at scale, remotely or by relocating abroad.
             </p>
           </motion.div>
 
